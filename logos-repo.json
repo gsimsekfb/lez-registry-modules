@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "name": "CHANGE-ME-modules",
-  "displayName": "CHANGE ME — My Logos Modules",
-  "description": "A short human description of this module catalog.",
-  "homepage": "https://example.com/modules",
-  "indexUrl": "https://github.com/CHANGE-ME-OWNER/CHANGE-ME-REPO/releases/download/index/index.json",
+  "name": "lez-registry-modules",
+  "displayName": "LEZ Program Registry Modules",
+  "description": "Logos Core modules for the LP-0023 LEZ Program Registry.",
+  "homepage": "https://github.com/gsimsekfb/lp23",
+  "indexUrl": "https://github.com/gsimsekfb/${REPO_NAME}/releases/download/index/index.json",
   "trustedSigners": []
 }

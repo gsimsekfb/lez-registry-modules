@@ -16,3 +16,7 @@
 ; After cloning a fork, materialise the submodule working trees with:
 ;
 ;   git submodule update --init --recursive
+[submodule "submodules/lp23"]
+	path = submodules/lp23
+	url = https://github.com/gsimsekfb/lp23
+	branch = main
