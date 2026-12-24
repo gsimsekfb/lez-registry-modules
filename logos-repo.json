@@ -4,6 +4,6 @@
   "displayName": "LEZ Program Registry Modules",
   "description": "Logos Core modules for the LP-0023 LEZ Program Registry.",
   "homepage": "https://github.com/gsimsekfb/lp23",
-  "indexUrl": "https://github.com/gsimsekfb/${REPO_NAME}/releases/download/index/index.json",
+  "indexUrl": "https://github.com/gsimsekfb/lez-registry-modules/releases/download/index/index.json",
   "trustedSigners": []
 }
