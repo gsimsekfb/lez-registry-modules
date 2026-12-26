@@ -17,8 +17,8 @@ on:
         default: false
   repository_dispatch:
     types: [rebuild-index]
-  schedule:
-    - cron: '17 */6 * * *'
+  # schedule:
+  #   - cron: '17 */6 * * *'
 
 # Forked repos default to a read-only GITHUB_TOKEN.
 permissions:
